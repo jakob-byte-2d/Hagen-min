@@ -47,7 +47,13 @@ docs/
 
 ## Kommandoer
 
-Fylles inn i steg 1.
+- `npm install` – installerer avhengighetene
+- `npm run dev` – utviklingsserver
+- `npm test` – kjører testene én gang (`npm run test:watch` holder dem gående)
+- `npm run build` – typesjekk og produksjonsbygg til `dist/`
+- `npm run preview` – viser produksjonsbygget lokalt
+
+GitHub Actions (`.github/workflows/publiser.yml`) kjører test og bygg på hver pull request, og publiserer til https://hage.jakobmyking.no når main endres.
 
 ## Arbeidsflyt
 

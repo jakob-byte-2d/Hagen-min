@@ -8,11 +8,11 @@ Hvert steg ender med en publisert app som virker. Kryss av når «Ferdig når» 
 **Ferdig når:** dokumentene ligger på main.
 
 ## Steg 1 – Skjelett
-- [ ] Vite, React, TypeScript og Tailwind med paletten som tema
-- [ ] Vitest med en første test
-- [ ] GitHub Actions som tester og bygger ved hver push og pull request
-- [ ] Publisering til GitHub Pages med eget domene
-- [ ] Bunnfaner med fire tomme faner og blomstmotivet
+- [x] Vite, React, TypeScript og Tailwind med paletten som tema
+- [x] Vitest med en første test
+- [x] GitHub Actions som tester og bygger ved hver push og pull request
+- [ ] Publisering til GitHub Pages med eget domene (hage.jakobmyking.no)
+- [x] Bunnfaner med fire tomme faner og blomstmotivet
 
 **Ferdig når:** appen åpnes på telefonen via domenet, og Actions er grønn.
 
