@@ -11,17 +11,17 @@ Hvert steg ender med en publisert app som virker. Kryss av når «Ferdig når» 
 - [x] Vite, React, TypeScript og Tailwind med paletten som tema
 - [x] Vitest med en første test
 - [x] GitHub Actions som tester og bygger ved hver push og pull request
-- [ ] Publisering til GitHub Pages med eget domene (hage.byte2d.no)
+- [x] Publisering til GitHub Pages med eget domene (hage.byte2d.no)
 - [x] Bunnfaner med fire tomme faner og blomstmotivet
 
 **Ferdig når:** appen åpnes på telefonen via domenet, og Actions er grønn.
 
 ## Steg 2 – Supabase
-- [ ] Prosjekt opprettet, miljøvariabler satt (bare URL og anon-nøkkel i klienten)
-- [ ] Migreringer for de seks tabellene, med RLS
-- [ ] Privat lagringsbøtte for kartbilder
-- [ ] Innlogging med engangskode og visningsnavn
-- [ ] Opprett husstand (med adressesøk), bli med via kode, husstand-siden
+- [x] Prosjekt opprettet, miljøvariabler satt (bare URL og publiserbar nøkkel i klienten)
+- [x] Migreringer for de seks tabellene, med RLS og tester (`supabase/tests/`)
+- [x] Privat lagringsbøtte for kartbilder
+- [x] Anonym innlogging med invitasjonskode og visningsnavn
+- [x] Start ny hage (med adressesøk), bli med via kode, husstand-siden
 
 **Ferdig når:** to personer er logget inn i samme husstand fra hver sin telefon.
 

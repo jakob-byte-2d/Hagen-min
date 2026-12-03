@@ -16,11 +16,12 @@ Et planteregister med skjøtselsplan og hagekart for en husstand. Flere i samme 
 
 ## 3. Innlogging og husstand
 
-- **Innlogging** med engangskode på e-post (6 siffer). Første gang skriver brukeren inn et visningsnavn.
-- **Ny husstand:** navn og adresse. Adressen søkes opp i Kartverkets adresse-API og gir husstandens koordinat.
-- **Bli med i husstand:** skriv inn invitasjonskoden (6 tegn) fra et medlem.
+- **Ingen konto, ingen e-post.** Første gang appen brukes, velger man «Bli med i en hage» eller «Start en ny hage». Da opprettes en anonym innlogging som lagres i nettleseren på telefonen.
+- **Start en ny hage:** hagenavn, adresse og eget navn. Adressen søkes opp i Kartverkets adresse-API og gir husstandens koordinat.
+- **Bli med:** invitasjonskoden (6 tegn) fra et medlem og eget navn. Feil kode gir «Fant ingen hage med den koden». Etter 10 feil forsøk på en time sperres brukeren i en time.
+- **Invitasjonskoden er nøkkelen.** Den deles med dem som skal være med, og brukes for å komme inn igjen fra en ny telefon. «Lag ny kode» gjør at den gamle slutter å virke for nye.
 - Alle medlemmer har like rettigheter. En bruker tilhører én husstand i 2.0. Datamodellen tillater flere senere.
-- **Husstand-siden** (fra menyknapp i toppen): medlemmer, invitasjonskode med «Lag ny kode», bytt visningsnavn, logg ut.
+- **Husstand-siden** (knappen «Husstand» i toppen): adresse, invitasjonskode med «Lag ny kode», medlemmer med «Fjern» for andre enn seg selv (f.eks. en gammel telefon), og bytt eget navn.
 
 ## 4. Navigasjon
 
@@ -115,11 +116,12 @@ Koordinater lagres som lengde og bredde (WGS84).
 | `kartbilder` | id, husstand_id, fil_sti, min_lon, min_lat, max_lon, max_lat, rotasjon_grader (0 i 2.0), gjennomsiktighet, kildetekst, endret_av, endret_tid |
 
 - Alle tabeller har tilgangsregler (RLS): man ser og endrer bare data i egen husstand.
+- `privat.kodeforsok` teller feil forsøk på invitasjonskoder (sperre mot gjetting). Hjelpefunksjonene for tilgang ligger også i skjemaet `privat`.
 - `kilde` er forberedt for AI-oppslag senere. `oppgaver` er en egen tabell, slik at avkryssing kan legges til uten ombygging.
 
 ## 13. Utseende
 
-- **Palett:** papir `#F1F3EA`, kort `#FBFCF7`, skog `#26402C`, mose `#5B7553`, bark `#7A6248`, oker `#B08A3E`, rose `#A25F6B`, rose lys `#F4E6E8`, tekst `#232922`, dempet `#6B7266`, kant `#DDE0D2`, varsel `#8C4A2F`.
+- **Palett:** papir `#F1F3EA`, kort `#FBFCF7`, skog `#26402C`, mose `#5B7553`, bark `#7A6248`, oker `#B08A3E`, rose `#A25F6B`, rose lys `#F4E6E8`, tekst `#232922`, dempet `#6B7266`, kant `#DDE0D2`, varsel `#8C4A2F`, varsel lys `#F5E4DD`, varsel kant `#E4D3CB`.
 - **Kartfarger:** `#FFFFFF`, `#B08A3E`, `#A25F6B` (standard), `#C0392B`, `#2E6FA8`, `#7D4FA0`, `#2F9E93`, `#DD7A2E`.
 - **Typografi:** serif til overskrifter og plantenavn, kursiv serif til latinske navn, monospace til tellere og perioder.
 - **Blomstmotivet** (fem kronblad og senter) brukes i medaljonger, kartnåler, årsstripen og lasteindikatoren.

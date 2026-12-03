@@ -1,8 +1,15 @@
 import { useState } from "react";
-import { CalendarDays, Leaf, Map, Plus, type LucideIcon } from "lucide-react";
+import { CalendarDays, Leaf, Map, Plus, Users, type LucideIcon } from "lucide-react";
 import { Blomst } from "./komponenter/Blomst";
+import { Kort } from "./komponenter/Kort";
+import { Knapp } from "./komponenter/Knapp";
 import { FANER, STARTFANE, type FaneId } from "./lib/faner";
 import { UnderBygging } from "./faner/UnderBygging";
+import { Skall } from "./faner/husstand/Skall";
+import { Velkommen } from "./faner/husstand/Velkommen";
+import { HusstandSide } from "./faner/husstand/HusstandSide";
+import { harDatabase } from "./data/supabase";
+import { useOkt } from "./data/okt";
 
 const IKONER: Record<FaneId, LucideIcon> = {
   leggtil: Plus,
@@ -31,8 +38,40 @@ const INNHOLD: Record<FaneId, { tittel: string; tekst: string }> = {
 };
 
 export default function App() {
+  const { okt, oppdater } = useOkt();
   const [fane, setFane] = useState<FaneId>(STARTFANE);
+  const [visHusstand, setVisHusstand] = useState(false);
   const innhold = INNHOLD[fane];
+
+  if (!harDatabase) {
+    return (
+      <Skall>
+        <Kort className="p-4 text-sm text-dempet">Appen er ikke koblet til databasen.</Kort>
+      </Skall>
+    );
+  }
+  if (okt.status === "laster") {
+    return (
+      <Skall>
+        <p className="text-center text-sm text-dempet">Henter hagen …</p>
+      </Skall>
+    );
+  }
+  if (okt.status === "feil") {
+    return (
+      <Skall>
+        <Kort className="space-y-3 p-4">
+          <p className="text-sm text-varsel">{okt.melding}</p>
+          <Knapp onClick={oppdater} className="w-full">
+            Prøv igjen
+          </Knapp>
+        </Kort>
+      </Skall>
+    );
+  }
+  if (okt.status === "ny") {
+    return <Velkommen ferdig={oppdater} />;
+  }
 
   return (
     <div className="min-h-dvh w-full">
@@ -42,8 +81,19 @@ export default function App() {
             storrelse={110}
             className="pointer-events-none absolute -top-7 -right-5 opacity-[0.07]"
           />
-          <h1 className="font-serif text-3xl leading-none tracking-tight text-skog">Hagen min</h1>
-          <p className="mt-1.5 text-sm text-dempet">Versjon 2.0 er under bygging</p>
+          <div className="flex items-start justify-between gap-2">
+            <div className="min-w-0">
+              <h1 className="font-serif text-3xl leading-none tracking-tight text-skog">Hagen min</h1>
+              <p className="mt-1.5 truncate text-sm text-dempet">{okt.min.husstand.navn}</p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setVisHusstand(true)}
+              className="relative flex h-11 shrink-0 items-center gap-1.5 rounded-full border border-kant bg-kort px-3 text-sm text-skog"
+            >
+              <Users size={16} /> Husstand
+            </button>
+          </div>
         </header>
 
         <main>
@@ -80,6 +130,8 @@ export default function App() {
           })}
         </div>
       </nav>
+
+      {visHusstand && <HusstandSide min={okt.min} oppdater={oppdater} lukk={() => setVisHusstand(false)} />}
     </div>
   );
 }

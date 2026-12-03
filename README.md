@@ -10,6 +10,7 @@ Planteregister med skjøtselsplan og hagekart for en husstand. Flere i samme hus
 - [Beslutninger](docs/BESLUTNINGER.md) – hva som er bestemt, og hvorfor
 - [Plan](docs/PLAN.md) – rekkefølgen, steg for steg
 - [Referanse fra 1.2](docs/referanse/README.md) – forrige versjon som fasit
+- [Oppsett](docs/OPPSETT.md) – Supabase og GitHub Pages
 - [Arbeidsregler](CLAUDE.md) – for Claude Code og andre som bidrar
 
 ## Kartdata

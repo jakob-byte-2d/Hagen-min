@@ -12,7 +12,7 @@ Les først:
 2. **SPEC.md styrer.** Avviker en endring fra SPEC.md, oppdateres SPEC.md i samme pull request.
 3. **Hver pull request ender med en app som bygger**, der testene er grønne og den virker på mobil.
 4. **Ren logikk i `src/lib/` skal ha tester** (Vitest).
-5. **Repoet er offentlig.** Aldri hemmeligheter (service_role-nøkkel, SMTP-passord), personopplysninger, adresser eller bilder av eiendommer. Klienten får bare Supabase-URL og anon-nøkkel via miljøvariabler.
+5. **Repoet er offentlig.** Aldri hemmeligheter (service_role-nøkkel, SMTP-passord), personopplysninger, adresser eller bilder av eiendommer. Klienten får bare Supabase-URL og publiserbar nøkkel, via `.env`.
 6. **Databaseendringer kun via migreringsfiler** i `supabase/migrations/`. Hver tabell skal ha RLS, slik at man bare når egen husstand.
 7. **Kartlag defineres bare i `src/kart/lag.ts`.** «© Kartverket» skal alltid vises på kartet.
 8. **Plantebiblioteket ligger bare i `src/data/bibliotek.json`.**
