@@ -22,7 +22,7 @@ Hver beslutning har én linje begrunnelse. Endres en beslutning, skrives den nye
 16. **Ingen AI-oppslag i 2.0.** Feltet `kilde` er forberedt. *AI koster per oppslag, og biblioteket og det manuelle skjemaet dekker behovet.*
 17. **Repoet er offentlig.** Ingen hemmeligheter, personopplysninger eller bilder av eiendommer i repoet. *Supabase-nøkkelen i klienten er offentlig by design. Tilgangen styres av RLS.*
 18. **Én branch og pull request per endring.** main skal alltid virke. Versjoner tagges v2.0, v2.1 og så videre.
-19. **Appen ligger på hage.jakobmyking.no.** jakobmyking.no samler flere verktøy, hvert på sitt underdomene. *Ett domene holder for alt, og Google Play-koblingen fungerer per underdomene.*
+19. **Appen ligger på hage.byte2d.no.** byte2d.no samler flere verktøy, hvert på sitt underdomene. *Ett domene holder for alt, og Google Play-koblingen fungerer per underdomene.*
 
 ## Åpne punkter
 

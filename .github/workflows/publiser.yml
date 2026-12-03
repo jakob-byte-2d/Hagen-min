@@ -1,5 +1,5 @@
 # Tester og bygger ved hver push og pull request.
-# Publiserer til GitHub Pages (hage.jakobmyking.no) når main endres.
+# Publiserer til GitHub Pages (hage.byte2d.no) når main endres.
 name: Test og publiser
 
 on:

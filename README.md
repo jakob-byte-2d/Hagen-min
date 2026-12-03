@@ -2,7 +2,7 @@
 
 Planteregister med skjøtselsplan og hagekart for en husstand. Flere i samme husstand ser og endrer den samme hagen fra hver sin telefon.
 
-**Status:** Versjon 2.0 bygges. Se [planen](docs/PLAN.md). Appen publiseres på https://hage.jakobmyking.no.
+**Status:** Versjon 2.0 bygges. Se [planen](docs/PLAN.md). Appen publiseres på https://hage.byte2d.no.
 
 ## Dokumentasjon
 
