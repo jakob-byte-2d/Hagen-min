@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Paletten fra 1.2. Bruk som bg-papir, text-skog, border-kant osv. */
+@theme {
+  --color-papir: #F1F3EA;
+  --color-kort: #FBFCF7;
+  --color-skog: #26402C;
+  --color-mose: #5B7553;
+  --color-bark: #7A6248;
+  --color-oker: #B08A3E;
+  --color-rose: #A25F6B;
+  --color-rose-lys: #F4E6E8;
+  --color-tekst: #232922;
+  --color-dempet: #6B7266;
+  --color-kant: #DDE0D2;
+  --color-varsel: #8C4A2F;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-papir);
+    color: var(--color-tekst);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
