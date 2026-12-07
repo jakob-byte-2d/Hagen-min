@@ -17,9 +17,11 @@ interface Props {
   hage: Hage;
   navnFor: (id: string | null) => string | undefined;
   gaTilLeggTil: () => void;
+  visPaKartet: (planteId: string) => void;
+  plasser: (planteId: string) => void;
 }
 
-export function Planter({ hage, navnFor, gaTilLeggTil }: Props) {
+export function Planter({ hage, navnFor, gaTilLeggTil, visPaKartet, plasser }: Props) {
   const [sok, setSok] = useState("");
   const [redigerer, setRedigerer] = useState<Plante | null>(null);
   const treff = useMemo(() => sokPlanter(hage.planter, sok), [hage.planter, sok]);
@@ -77,7 +79,14 @@ export function Planter({ hage, navnFor, gaTilLeggTil }: Props) {
       </div>
 
       {treff.map((p) => (
-        <PlanteKort key={p.id} plante={p} navnFor={navnFor} rediger={() => setRedigerer(p)} />
+        <PlanteKort
+          key={p.id}
+          plante={p}
+          navnFor={navnFor}
+          rediger={() => setRedigerer(p)}
+          visPaKartet={() => visPaKartet(p.id)}
+          plasser={() => plasser(p.id)}
+        />
       ))}
 
       {treff.length === 0 && (

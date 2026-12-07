@@ -29,9 +29,20 @@ Hver beslutning har én linje begrunnelse. Endres en beslutning, skrives den nye
 23. **Id-er for planter og oppgaver lages i appen**, og hvert lagringssteg tåler å kjøres på nytt (insert, upsert, «fjern de som ikke er med»). *En lagring som stopper halvveis, kan prøves igjen uten duplikater, uten egne databasefunksjoner.*
 24. **Ett felles skjema for å legge inn og redigere planter**, med skjøtselsrådene i en sammenfoldet del. *Samme felter og regler begge steder, og skjemaet holdes kort på mobil.*
 
+## Tatt 7. desember 2026
+
+25. **Kartverkets tjenester, alle i EPSG:3857, uten nøkkel:**
+    - Topografisk: WMTS-cachen `https://cache.kartverket.no/v1/wmts/1.0.0/topo/default/webmercator/{z}/{y}/{x}.png`, nivå 0–18 (forstørres nærmere enn 18).
+    - Terreng: WMS `https://wms.geonorge.no/skwms1/wms.hoyde-dtm`, laget `DTM:skyggerelieff`.
+    - Eiendomsgrenser: WMS `https://wms.geonorge.no/skwms1/wms.matrikkelkart`, laget `matrikkelkart` (teiger, grenser, grensepunkter og matrikkelnummer), fra zoomnivå 15.
+
+    *WMTS-cachen er rask og har «Ingen» tilgangsbegrensninger og avgifter i Capabilities. WMS gir lidar og eiendomsgrenser. Matrikkelkartet oppgir EPSG:3857; støtter et lag det likevel ikke, kan OpenLayers be om UTM og projisere selv (`ol/proj/utm`).*
+26. **Posisjonen brukes bare i appen og lagres aldri**, bortsett fra som punkter brukeren selv lagrer. *Ingen personopplysning om hvor folk er, havner i databasen.*
+27. **OpenLayers lastes først når kartet åpnes** (egen del av appen). *Resten av appen starter like raskt som før.*
+
 ## Åpne punkter
 
 | Spørsmål | Avklares i |
 | --- | --- |
-| Nøyaktige adresser og projeksjoner for Kartverkets tjenester | Steg 4 |
+| Terreng- og eiendomslagene (WMS) er ikke prøvd fra utviklingsmiljøet, der geonorge.no er sperret. Sjekkes på telefon. | Steg 4 |
 | Gratisprosjekter i Supabase settes på pause ved lang inaktivitet. Uproblematisk ved daglig bruk, vurderes før Play-lansering. | Steg 7 |
