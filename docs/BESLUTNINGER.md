@@ -10,7 +10,7 @@ Hver beslutning har én linje begrunnelse. Endres en beslutning, skrives den nye
 4. **React, Vite, TypeScript og Tailwind.** *Kjent oppsett, og typer fanger feil i datamodellen tidlig.*
 5. **GitHub Pages med eget domene.** *Gratis, og Play krever `/.well-known/assetlinks.json` i roten av domenet.*
 6. **Supabase i eget prosjekt** (innlogging, Postgres, fillagring). *Appen blir offentlig og skal ikke dele database med andre apper.*
-7. **Innlogging med engangskode på e-post**, ikke lenke. *Lenker åpnes ofte i nettleseren i stedet for i appen.*
+7. ~~Innlogging med engangskode på e-post~~ – *erstattet av 20.*
 8. **Husstander i datamodellen fra start.** *Andre familier kan bruke appen uten ombygging.*
 9. **Automatisk lagring, siste lagring vinner per rad.** *Databasen håndterer samtidighet, så flettelogikken og Lagre-knappen fra 1.2 trengs ikke.*
 10. **OpenLayers.** Kartet vises i Web Mercator (EPSG:3857), koordinater lagres i WGS84. *Håndterer WMS og knip-zoom uten tillegg. UTM kan legges til hvis et lag krever det.*
@@ -23,12 +23,13 @@ Hver beslutning har én linje begrunnelse. Endres en beslutning, skrives den nye
 17. **Repoet er offentlig.** Ingen hemmeligheter, personopplysninger eller bilder av eiendommer i repoet. *Supabase-nøkkelen i klienten er offentlig by design. Tilgangen styres av RLS.*
 18. **Én branch og pull request per endring.** main skal alltid virke. Versjoner tagges v2.0, v2.1 og så videre.
 19. **Appen ligger på hage.byte2d.no.** byte2d.no samler flere verktøy, hvert på sitt underdomene. *Ett domene holder for alt, og Google Play-koblingen fungerer per underdomene.*
+20. **Anonym innlogging, og invitasjonskoden er nøkkelen** (erstatter 7). Ingen e-post, ingen konto. Tilgangen ligger i nettleseren på telefonen; ved ny telefon kommer man inn igjen med koden. Sperre mot gjetting: 10 feil forsøk per time. *Supabase sin innebygde e-post når bare prosjektets eier, og egen e-posttjeneste ble valgt bort.*
+21. **Offentlige Supabase-verdier i `.env` i repoet** (URL og publiserbar nøkkel). Lokale overstyringer i `.env.local`, som ikke sjekkes inn. *Verdiene er offentlige by design og havner uansett i appen; tilgangen styres av RLS.*
+22. **Hjelpefunksjoner for tilgang i skjemaet `privat`**, utenfor API-et. Bare funksjoner appen skal kalle, ligger i `public`. *Supabase eksponerer alt i `public` som RPC.*
 
 ## Åpne punkter
 
 | Spørsmål | Avklares i |
 | --- | --- |
-| Om det er en ledig plass i Supabase-gratisplanen | Steg 2 |
-| E-post for innloggingskoder. Supabase sin innebygde e-post er begrenset, så trolig trengs en SMTP-tjeneste med gratisnivå. Må sjekkes. | Steg 2 |
 | Nøyaktige adresser og projeksjoner for Kartverkets tjenester | Steg 4 |
 | Gratisprosjekter i Supabase settes på pause ved lang inaktivitet. Uproblematisk ved daglig bruk, vurderes før Play-lansering. | Steg 7 |
