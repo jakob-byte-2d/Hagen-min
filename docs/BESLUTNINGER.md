@@ -26,6 +26,8 @@ Hver beslutning har én linje begrunnelse. Endres en beslutning, skrives den nye
 20. **Anonym innlogging, og invitasjonskoden er nøkkelen** (erstatter 7). Ingen e-post, ingen konto. Tilgangen ligger i nettleseren på telefonen; ved ny telefon kommer man inn igjen med koden. Sperre mot gjetting: 10 feil forsøk per time. *Supabase sin innebygde e-post når bare prosjektets eier, og egen e-posttjeneste ble valgt bort.*
 21. **Offentlige Supabase-verdier i `.env` i repoet** (URL og publiserbar nøkkel). Lokale overstyringer i `.env.local`, som ikke sjekkes inn. *Verdiene er offentlige by design og havner uansett i appen; tilgangen styres av RLS.*
 22. **Hjelpefunksjoner for tilgang i skjemaet `privat`**, utenfor API-et. Bare funksjoner appen skal kalle, ligger i `public`. *Supabase eksponerer alt i `public` som RPC.*
+23. **Id-er for planter og oppgaver lages i appen**, og hvert lagringssteg tåler å kjøres på nytt (insert, upsert, «fjern de som ikke er med»). *En lagring som stopper halvveis, kan prøves igjen uten duplikater, uten egne databasefunksjoner.*
+24. **Ett felles skjema for å legge inn og redigere planter**, med skjøtselsrådene i en sammenfoldet del. *Samme felter og regler begge steder, og skjemaet holdes kort på mobil.*
 
 ## Åpne punkter
 

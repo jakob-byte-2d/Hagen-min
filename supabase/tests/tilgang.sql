@@ -81,11 +81,38 @@ begin
     'opprettet_av settes av databasen, ikke av appen';
 end $$;
 
+-- Appen lagrer oppgaver med egne id-er og upsert, og fjerner bortvalgte med «not in».
+-- Begge må virke under RLS og tåle å kjøres to ganger.
+do $$
+declare p uuid := current_setting('test.p1')::uuid;
+begin
+  for i in 1..2 loop
+    insert into public.oppgaver (id, plante_id, tekst, mnd_fra, mnd_til, rekkefolge)
+    values ('22222222-2222-4222-8222-222222222221', p, 'Beskjær', 4, 4, 1),
+           ('22222222-2222-4222-8222-222222222222', p, 'Vann', 6, 8, 2)
+    on conflict (id) do update set tekst = excluded.tekst, mnd_fra = excluded.mnd_fra,
+      mnd_til = excluded.mnd_til, rekkefolge = excluded.rekkefolge;
+  end loop;
+  assert (select count(*) from public.oppgaver where plante_id = p) = 3, 'upsert to ganger skal gi 3 oppgaver';
+  delete from public.oppgaver where plante_id = p
+    and id not in ('22222222-2222-4222-8222-222222222221', '22222222-2222-4222-8222-222222222222');
+  assert (select count(*) from public.oppgaver where plante_id = p) = 2, 'bortvalgt oppgave skal fjernes';
+  insert into public.planter (id, husstand_id, navn)
+  values ('33333333-3333-4333-8333-333333333333', current_setting('test.h1')::uuid, 'Med egen id');
+  begin
+    insert into public.planter (id, husstand_id, navn)
+    values ('33333333-3333-4333-8333-333333333333', current_setting('test.h1')::uuid, 'Med egen id');
+    raise exception 'FEIL: samme plante-id ble godtatt to ganger';
+  exception when unique_violation then null;
+  end;
+  delete from public.planter where id = '33333333-3333-4333-8333-333333333333';
+end $$;
+
 -- Bjørn ser og endrer planten, og blir registrert som siste endrer
 select pg_temp.som('00000000-0000-4000-8000-00000000000b');
 do $$ begin
   assert (select count(*) from public.planter) = 1, 'Bjørn skal se planten';
-  assert (select count(*) from public.oppgaver) = 1, 'Bjørn skal se oppgaven';
+  assert (select count(*) from public.oppgaver) = 2, 'Bjørn skal se oppgavene';
   assert (select count(*) from public.punkter) = 1, 'Bjørn skal se punktet';
   update public.planter set notater = 'Fra mor' where id = current_setting('test.p1')::uuid;
   assert (select endret_av from public.planter) = '00000000-0000-4000-8000-00000000000b', 'endret_av skal være Bjørn';

@@ -5,6 +5,7 @@ interface Props {
   storrelse?: number;
   farge?: string;
   senter?: string;
+  kontur?: boolean;
   className?: string;
 }
 
@@ -14,6 +15,7 @@ export function Blomst({
   storrelse = 20,
   farge = "var(--color-mose)",
   senter = "var(--color-oker)",
+  kontur = false,
   className,
 }: Props) {
   return (
@@ -32,6 +34,9 @@ export function Blomst({
           rx="7.5"
           ry="11"
           fill={farge}
+          stroke={kontur ? "var(--color-tekst)" : undefined}
+          strokeOpacity={kontur ? 0.35 : undefined}
+          strokeWidth={kontur ? 1.2 : undefined}
           transform={`rotate(${v} 24 24)`}
         />
       ))}

@@ -35,3 +35,20 @@
     transition: none !important;
   }
 }
+
+/* Lasteindikatoren: blomsten åpner og lukker seg. Slås av ved redusert bevegelse (over). */
+@keyframes blomstre {
+  0%,
+  100% {
+    transform: scale(0.6);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.blomstre {
+  animation: blomstre 2.4s ease-in-out infinite;
+  transform-origin: center;
+}
