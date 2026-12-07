@@ -30,8 +30,9 @@ Et planteregister med skjøtselsplan og hagekart for en husstand. Flere i samme 
 
 ## 5. Lagring
 
-- Alt lagres automatisk når det endres. Ingen Lagre-knapp.
-- Lagringsstatus i toppen: «Lagrer …», «Sist lagret i dag 14:32 av Kirsten» eller «Fikk ikke lagret – prøver igjen».
+- Alt lagres med en gang: når en plante legges i hagen, når «Lagre endringer» trykkes i redigeringen, og når en plante slettes. Ingen felles Lagre-knapp.
+- Lagringsstatus i toppen: «Lagrer …», «Sist lagret i dag 14:32 av Kirsten» (siste endring i hagen) eller «Fikk ikke lagret».
+- Feiler en lagring, blir skjemaet stående åpent med det brukeren skrev, og brukeren prøver igjen. Id-ene lages i appen, så et nytt forsøk lager aldri duplikater.
 - Data hentes på nytt når appen åpnes, ved fanebytte og når appen kommer i fokus.
 - Siste lagring vinner per rad. Ingen sanntidsoppdatering i 2.0.
 - Krever nett. Uten nett vises en melding, og ingenting går tapt av det som allerede er lagret.

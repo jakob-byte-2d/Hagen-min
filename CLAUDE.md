@@ -39,7 +39,7 @@ src/
   data/         bibliotek.json, Supabase-klient og spørringer
   kart/         kartkomponent, lag.ts, farger.ts
   komponenter/  felles UI (Blomst, Knapp, Kort …)
-  faner/        leggtil, planter, kart, plan, husstand
+  faner/        leggtil, planter, kart, plan, husstand, felles (planteskjema)
 supabase/
   migrations/
 docs/

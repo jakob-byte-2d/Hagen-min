@@ -26,12 +26,13 @@ Hvert steg ender med en publisert app som virker. Kryss av når «Ferdig når» 
 **Ferdig når:** to personer er logget inn i samme husstand fra hver sin telefon.
 
 ## Steg 3 – Planter og plan
-- [ ] `src/lib`: måneder, dato, oppgavetyper og bibliotekoppslag, med tester (løftet fra referansen)
-- [ ] `src/data/bibliotek.json` med de 45 plantene
-- [ ] Legg til (bibliotek og manuelt skjema)
-- [ ] Planter-fanen (søk, kort, rediger, slett, Wikipedia-lenke)
-- [ ] Plan-fanen (årsstripe, filtre, månedskort)
-- [ ] Automatisk lagring med status
+- [x] `src/lib`: måneder, dato, oppgavetyper og bibliotekoppslag, med tester (løftet fra referansen)
+- [x] `src/data/bibliotek.json` med de 45 plantene
+- [x] Legg til (bibliotek og manuelt skjema)
+- [x] Planter-fanen (søk, kort, rediger, slett, Wikipedia-lenke)
+- [x] Plan-fanen (årsstripe, filtre, månedskort)
+- [x] Automatisk lagring med status
+- [ ] Testet på to telefoner (venter på at Supabase-prosjektet startes igjen)
 
 **Ferdig når:** en plante lagt inn av den ene vises hos den andre, og testene er grønne.
 
@@ -39,6 +40,7 @@ Hvert steg ender med en publisert app som virker. Kryss av når «Ferdig når» 
 - [ ] OpenLayers med lagliste i `src/kart/lag.ts`: topografisk kart, terreng (lidar) og eiendomsgrenser
 - [ ] Kartet åpner over husstandens adresse
 - [ ] Punkter i plantens farge, infokort og plasseringsmodus
+- [ ] «Plasser på kartet» etter Legg til, og «Vis på kartet» på plantekortet
 - [ ] Kreditering «© Kartverket»
 
 **Ferdig når:** punkter satt av den ene står på samme sted hos den andre.

@@ -1,0 +1,1206 @@
+[
+  {
+    "navn": "Rododendron",
+    "latin": "Rhododendron",
+    "alias": [
+      "rhododendron",
+      "alperose"
+    ],
+    "herdighet": "H4–H6, avhengig av sort",
+    "plassering": "Halvskygge, skjermet mot vintersol og vind",
+    "jord": "Sur, humusrik og godt drenert",
+    "vanning": "Jevnt fuktig; regnvann er best",
+    "gjodsling": "Surjordsgjødsel april–mai",
+    "beskjaering_naar": "Sjelden nødvendig",
+    "beskjaering_hvordan": "Fjern kun skadde greiner etter blomstring",
+    "vinterdekking": "Granbar rundt unge planter i utsatte strøk",
+    "sykdommer": "Rotråte i våt jord, knoppdød",
+    "oppgaver": [
+      {
+        "tekst": "Gjødsle med surjordsgjødsel",
+        "mnd_fra": 4,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": "Ikke gjødsle etter juli."
+      },
+      {
+        "tekst": "Vann grundig i tørkeperioder",
+        "mnd_fra": 5,
+        "mnd_til": 9,
+        "gjentas": "manedlig",
+        "notat": "Jorda skal aldri tørke helt ut."
+      }
+    ]
+  },
+  {
+    "navn": "Hagehortensia",
+    "latin": "Hydrangea macrophylla",
+    "alias": [
+      "hortensia"
+    ],
+    "herdighet": "H3–H4",
+    "plassering": "Halvskygge, lunt",
+    "jord": "Næringsrik og fuktighetsholdende",
+    "vanning": "Rikelig i varme perioder",
+    "gjodsling": "Vår og forsommer",
+    "beskjaering_naar": "April",
+    "beskjaering_hvordan": "Fjern fjorårets blomsterstander ned til friskt knoppepar",
+    "vinterdekking": "Dekk basis med løv eller granbar i kalde strøk",
+    "sykdommer": "Meldugg, bladlus",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær ned til friskt knoppepar",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Ikke klipp om høsten — knoppene sitter i fjorårsveden."
+      },
+      {
+        "tekst": "Vann rikelig i tørke",
+        "mnd_fra": 6,
+        "mnd_til": 8,
+        "gjentas": "manedlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Syrinhortensia",
+    "latin": "Hydrangea paniculata",
+    "alias": [
+      "paniculata",
+      "limelight"
+    ],
+    "herdighet": "H5–H6",
+    "plassering": "Sol til halvskygge",
+    "jord": "Næringsrik, jevnt fuktig",
+    "vanning": "I tørkeperioder",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Mars–april",
+    "beskjaering_hvordan": "Klipp hardt ned til 2–3 knoppepar; blomstrer på årsskudd",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær hardt ned",
+        "mnd_fra": 3,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Blomstrer på nye skudd — tåler kraftig klipp."
+      }
+    ]
+  },
+  {
+    "navn": "Rose",
+    "latin": "Rosa",
+    "alias": [
+      "roser",
+      "rosebusk",
+      "buskrose"
+    ],
+    "herdighet": "H3–H6, sortsavhengig",
+    "plassering": "Full sol, luftig",
+    "jord": "Dyp, næringsrik leirholdig jord",
+    "vanning": "Ved rota i tørke, ikke over bladene",
+    "gjodsling": "Mai og etter første blomstring",
+    "beskjaering_naar": "April–mai, ved bjørkeløvsprett",
+    "beskjaering_hvordan": "Skjær til friskt vev, åpne midten av busken",
+    "vinterdekking": "Hypp jord over podestedet i november",
+    "sykdommer": "Meldugg, svartflekk, bladlus",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær ned til friskt vev",
+        "mnd_fra": 4,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": "Vent til bjørka har museører."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 5,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": ""
+      },
+      {
+        "tekst": "Hypp jord over podestedet",
+        "mnd_fra": 11,
+        "mnd_til": 11,
+        "gjentas": "arlig",
+        "notat": "Fjernes forsiktig i april."
+      }
+    ]
+  },
+  {
+    "navn": "Klatrerose",
+    "latin": "Rosa",
+    "alias": [
+      "klatreroser"
+    ],
+    "herdighet": "H3–H5",
+    "plassering": "Full sol mot vegg eller espalier",
+    "jord": "Dyp og næringsrik",
+    "vanning": "Ved rota i tørke",
+    "gjodsling": "Mai",
+    "beskjaering_naar": "April",
+    "beskjaering_hvordan": "Fjern dødt, bind hovedgreiner vannrett for mer blomst",
+    "vinterdekking": "Dekk basis i kalde strøk",
+    "sykdommer": "Meldugg, svartflekk",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær og bind opp greiner",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Vannrette greiner gir flest blomster."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 5,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Syrin",
+    "latin": "Syringa vulgaris",
+    "alias": [
+      "syriner"
+    ],
+    "herdighet": "H7",
+    "plassering": "Full sol",
+    "jord": "Kalkholdig, veldrenert; nøysom",
+    "vanning": "Klarer seg selv etter etablering",
+    "gjodsling": "Sjelden nødvendig",
+    "beskjaering_naar": "Rett etter blomstring",
+    "beskjaering_hvordan": "Tynn ut gamle greiner ved basis",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt; rotskudd kan bre seg",
+    "oppgaver": [
+      {
+        "tekst": "Tynn ut gamle greiner etter blomstring",
+        "mnd_fra": 6,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": "Holder busken ung — trengs ikke hvert år."
+      }
+    ]
+  },
+  {
+    "navn": "Pion",
+    "latin": "Paeonia",
+    "alias": [
+      "peon",
+      "pioner",
+      "bondepion",
+      "silkepion"
+    ],
+    "herdighet": "H7",
+    "plassering": "Sol, står best urørt i mange år",
+    "jord": "Dyp, næringsrik",
+    "vanning": "Sjelden nødvendig",
+    "gjodsling": "Litt kompost om våren",
+    "beskjaering_naar": "Oktober",
+    "beskjaering_hvordan": "Skjær ned og fjern alt bladverk",
+    "vinterdekking": "Ikke nødvendig; ikke plant dypt",
+    "sykdommer": "Gråskimmel — derfor fjernes bladverket",
+    "oppgaver": [
+      {
+        "tekst": "Skjær ned og fjern bladverket",
+        "mnd_fra": 10,
+        "mnd_til": 10,
+        "gjentas": "arlig",
+        "notat": "Kast bladene, ikke kompostér — forebygger gråskimmel."
+      }
+    ]
+  },
+  {
+    "navn": "Hosta",
+    "latin": "Hosta",
+    "alias": [
+      "bladlilje"
+    ],
+    "herdighet": "H7",
+    "plassering": "Skygge til halvskygge",
+    "jord": "Fuktig, humusrik",
+    "vanning": "I langvarig tørke",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Ikke nødvendig",
+    "beskjaering_hvordan": "Vissent løv kan fjernes vår eller høst",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Snegler elsker den — plukk ved behov",
+    "oppgaver": []
+  },
+  {
+    "navn": "Lavendel",
+    "latin": "Lavandula angustifolia",
+    "alias": [
+      "lavendler"
+    ],
+    "herdighet": "H3–H4",
+    "plassering": "Full sol, varmt og tørt",
+    "jord": "Skrinn, kalkholdig, svært veldrenert",
+    "vanning": "Tåler tørke; hater våte føtter",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "April",
+    "beskjaering_hvordan": "Klipp av en tredjedel, aldri ned i gammel ved",
+    "vinterdekking": "Godt drenert jord er viktigste vinterbeskyttelse",
+    "sykdommer": "Råtner i våt jord",
+    "oppgaver": [
+      {
+        "tekst": "Klipp tilbake en tredjedel",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Aldri ned i gammel ved — den skyter ikke derfra."
+      }
+    ]
+  },
+  {
+    "navn": "Epletre",
+    "latin": "Malus domestica",
+    "alias": [
+      "eple",
+      "epler"
+    ],
+    "herdighet": "H1–H5, sortsavhengig",
+    "plassering": "Full sol, lunt",
+    "jord": "Dyp, veldrenert",
+    "vanning": "Unge trær i tørke",
+    "gjodsling": "April–mai",
+    "beskjaering_naar": "Mars–april",
+    "beskjaering_hvordan": "Åpne krona for lys, fjern vannskudd og kryssende greiner",
+    "vinterdekking": "Gnagerbeskyttelse rundt stammen på unge trær",
+    "sykdommer": "Skurv, fruktmøll",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær krona",
+        "mnd_fra": 3,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Lys og luft inn i krona gir bedre frukt."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 4,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Pæretre",
+    "latin": "Pyrus communis",
+    "alias": [
+      "pære",
+      "pærer"
+    ],
+    "herdighet": "H2–H4",
+    "plassering": "Full sol, den varmeste plassen i hagen",
+    "jord": "Dyp, næringsrik",
+    "vanning": "Unge trær i tørke",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Mars–april",
+    "beskjaering_hvordan": "Som eple, men mer forsiktig",
+    "vinterdekking": "Gnagerbeskyttelse på unge trær",
+    "sykdommer": "Pærerust — unngå einer i nærheten",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær krona",
+        "mnd_fra": 3,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": ""
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 4,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Plommetre",
+    "latin": "Prunus domestica",
+    "alias": [
+      "plomme",
+      "plommer"
+    ],
+    "herdighet": "H2–H4",
+    "plassering": "Full sol, lunt",
+    "jord": "Næringsrik, veldrenert",
+    "vanning": "I tørke under fruktsetting",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Juli–august, aldri om vinteren",
+    "beskjaering_hvordan": "Lett tynning etter høsting",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Sølvglans — derfor sommerskjæring",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær etter høsting",
+        "mnd_fra": 7,
+        "mnd_til": 8,
+        "gjentas": "arlig",
+        "notat": "Vinterskjæring gir sølvglans — vent til sommeren."
+      }
+    ]
+  },
+  {
+    "navn": "Kirsebærtre",
+    "latin": "Prunus avium",
+    "alias": [
+      "kirsebær",
+      "moreller",
+      "morelltre"
+    ],
+    "herdighet": "H2–H4",
+    "plassering": "Full sol",
+    "jord": "Dyp, veldrenert",
+    "vanning": "I tørke under modning",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Etter høsting",
+    "beskjaering_hvordan": "Lett tynning, som plomme",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Kirsebærflue, heggeflekk",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær etter høsting",
+        "mnd_fra": 8,
+        "mnd_til": 8,
+        "gjentas": "arlig",
+        "notat": "Aldri om vinteren."
+      }
+    ]
+  },
+  {
+    "navn": "Rips",
+    "latin": "Ribes rubrum",
+    "alias": [
+      "ripsbusk"
+    ],
+    "herdighet": "H7",
+    "plassering": "Sol til halvskygge",
+    "jord": "Næringsrik, fuktighetsholdende",
+    "vanning": "I tørke under bærmodning",
+    "gjodsling": "April",
+    "beskjaering_naar": "Februar–mars",
+    "beskjaering_hvordan": "Fjern greiner eldre enn 4–5 år ved basis",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Bladlus, mjøldogg",
+    "oppgaver": [
+      {
+        "tekst": "Tynn ut gamle greiner",
+        "mnd_fra": 2,
+        "mnd_til": 3,
+        "gjentas": "arlig",
+        "notat": "Bærer best på 2–3 år gamle greiner."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Solbær",
+    "latin": "Ribes nigrum",
+    "alias": [
+      "solbærbusk"
+    ],
+    "herdighet": "H7",
+    "plassering": "Sol",
+    "jord": "Næringsrik og fuktig",
+    "vanning": "I tørke under bærmodning",
+    "gjodsling": "April",
+    "beskjaering_naar": "Februar–mars",
+    "beskjaering_hvordan": "Fjern en tredjedel av de eldste greinene ved basis",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Solbærgallmidd, mjøldogg",
+    "oppgaver": [
+      {
+        "tekst": "Tynn ut gamle greiner",
+        "mnd_fra": 2,
+        "mnd_til": 3,
+        "gjentas": "arlig",
+        "notat": "Bærer best på ungt skudd."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Stikkelsbær",
+    "latin": "Ribes uva-crispa",
+    "alias": [
+      "stikkelsbærbusk"
+    ],
+    "herdighet": "H6",
+    "plassering": "Sol, luftig mot mjøldogg",
+    "jord": "Næringsrik, veldrenert",
+    "vanning": "I tørke",
+    "gjodsling": "April",
+    "beskjaering_naar": "Februar–mars",
+    "beskjaering_hvordan": "Åpne busken for lys og luft",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Stikkelsbærdreper (mjøldogg)",
+    "oppgaver": [
+      {
+        "tekst": "Tynn og åpne busken",
+        "mnd_fra": 2,
+        "mnd_til": 3,
+        "gjentas": "arlig",
+        "notat": "Luftig busk får mindre mjøldogg."
+      }
+    ]
+  },
+  {
+    "navn": "Bringebær",
+    "latin": "Rubus idaeus",
+    "alias": [
+      "bringebærbusk"
+    ],
+    "herdighet": "H5–H7",
+    "plassering": "Sol, med oppbinding",
+    "jord": "Veldrenert, næringsrik",
+    "vanning": "I tørke under bæring",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "August–september",
+    "beskjaering_hvordan": "Skjær avbårne skudd ved bakken, bind opp nye",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Skuddsyke, bringebærbille",
+    "oppgaver": [
+      {
+        "tekst": "Skjær ut avbårne skudd og bind opp nye",
+        "mnd_fra": 8,
+        "mnd_til": 9,
+        "gjentas": "arlig",
+        "notat": "Gjelder sorter som bærer på fjorårsskudd."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 4,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Jordbær",
+    "latin": "Fragaria × ananassa",
+    "alias": [
+      "jordbærplante"
+    ],
+    "herdighet": "H6–H7",
+    "plassering": "Full sol",
+    "jord": "Næringsrik, veldrenert",
+    "vanning": "Jevnt under blomstring og modning",
+    "gjodsling": "April og etter høsting",
+    "beskjaering_naar": "Etter høsting",
+    "beskjaering_hvordan": "Klipp av gammelt bladverk, spar hjerteskuddet",
+    "vinterdekking": "Fiberduk i barfrost-strøk",
+    "sykdommer": "Gråskimmel, jordbærsnutebille",
+    "oppgaver": [
+      {
+        "tekst": "Fjern gammelt bladverk etter høsting",
+        "mnd_fra": 7,
+        "mnd_til": 8,
+        "gjentas": "arlig",
+        "notat": "Spar hjerteskuddet i midten."
+      },
+      {
+        "tekst": "Gjødsle",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Hageblåbær",
+    "latin": "Vaccinium corymbosum",
+    "alias": [
+      "blåbær",
+      "blåbærbusk"
+    ],
+    "herdighet": "H4–H6",
+    "plassering": "Sol til lett skygge",
+    "jord": "Sur torvjord, pH 4–5",
+    "vanning": "Jevnt fuktig, helst regnvann",
+    "gjodsling": "Surjordsgjødsel april–mai",
+    "beskjaering_naar": "Mars",
+    "beskjaering_hvordan": "Tynn eldre greiner på etablerte busker",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Klorose i for basisk jord",
+    "oppgaver": [
+      {
+        "tekst": "Gjødsle med surjordsgjødsel",
+        "mnd_fra": 4,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": ""
+      },
+      {
+        "tekst": "Vann i tørke",
+        "mnd_fra": 6,
+        "mnd_til": 8,
+        "gjentas": "manedlig",
+        "notat": "Regnvann er best — kalkholdig vann gir gule blad."
+      }
+    ]
+  },
+  {
+    "navn": "Klematis",
+    "latin": "Clematis",
+    "alias": [
+      "klematiser"
+    ],
+    "herdighet": "H3–H6, sortsavhengig",
+    "plassering": "Sol på toppen, skygge ved rota",
+    "jord": "Næringsrik, kjølig og fuktig ved rota",
+    "vanning": "I tørke",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Mars–april, avhengig av gruppe",
+    "beskjaering_hvordan": "Storblomstrede: lett; viticella: hardt ned",
+    "vinterdekking": "Dekk rotpartiet",
+    "sykdommer": "Klematisvisning på storblomstrede",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær etter sortens gruppe",
+        "mnd_fra": 3,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Viticella-typer klippes hardt, vårblomstrende nesten ikke."
+      }
+    ]
+  },
+  {
+    "navn": "Spirea",
+    "latin": "Spiraea",
+    "alias": [
+      "spirea",
+      "brudespirea"
+    ],
+    "herdighet": "H6–H7",
+    "plassering": "Sol",
+    "jord": "Nøysom",
+    "vanning": "Klarer seg selv",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Vårblomstrende: etter blomstring. Sommerblomstrende: tidlig vår",
+    "beskjaering_hvordan": "Tynn eller klipp ned",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær",
+        "mnd_fra": 4,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": "Vårblomstrende etter blomstring, sommerblomstrende i april."
+      }
+    ]
+  },
+  {
+    "navn": "Sommerfuglbusk",
+    "latin": "Buddleja davidii",
+    "alias": [
+      "buddleja",
+      "sommerfuglbusken"
+    ],
+    "herdighet": "H3",
+    "plassering": "Full sol, lunt",
+    "jord": "Veldrenert",
+    "vanning": "I tørke første år",
+    "gjodsling": "Litt om våren",
+    "beskjaering_naar": "April",
+    "beskjaering_hvordan": "Klipp hardt ned til 30–50 cm; blomstrer på årsskudd",
+    "vinterdekking": "Dekk basis med løv i november",
+    "sykdommer": "Fryser ofte ned, skyter fra basis",
+    "oppgaver": [
+      {
+        "tekst": "Klipp hardt ned",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Ser død ut lenge om våren — vent med å gi opp."
+      },
+      {
+        "tekst": "Dekk basis med løv",
+        "mnd_fra": 11,
+        "mnd_til": 11,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Forsythia",
+    "latin": "Forsythia",
+    "alias": [
+      "gullbusk"
+    ],
+    "herdighet": "H4–H6",
+    "plassering": "Sol",
+    "jord": "Nøysom",
+    "vanning": "Klarer seg selv",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Rett etter blomstring",
+    "beskjaering_hvordan": "Tynn ut gamle greiner ved basis",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Tynn etter blomstring",
+        "mnd_fra": 5,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": "Blomstrer på fjorårsved — ikke klipp om høsten."
+      }
+    ]
+  },
+  {
+    "navn": "Duftskjærsmin",
+    "latin": "Philadelphus coronarius",
+    "alias": [
+      "skjærsmin",
+      "jasmin",
+      "pipeblomst"
+    ],
+    "herdighet": "H4–H6",
+    "plassering": "Sol til halvskygge",
+    "jord": "Nøysom",
+    "vanning": "Klarer seg selv",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Etter blomstring",
+    "beskjaering_hvordan": "Tynn ut gamle greiner",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Bladlus",
+    "oppgaver": [
+      {
+        "tekst": "Tynn etter blomstring",
+        "mnd_fra": 7,
+        "mnd_til": 7,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Magnolia",
+    "latin": "Magnolia",
+    "alias": [
+      "magnoliatre"
+    ],
+    "herdighet": "H3–H4",
+    "plassering": "Lunt, skjermet mot morgensol på frosne knopper",
+    "jord": "Humusrik, lett sur",
+    "vanning": "Unge planter i tørke",
+    "gjodsling": "Sparsomt",
+    "beskjaering_naar": "Helst aldri",
+    "beskjaering_hvordan": "Kun skadde greiner, etter blomstring",
+    "vinterdekking": "Dekk rotpartiet på unge planter",
+    "sykdommer": "Frostskade på knopper",
+    "oppgaver": [
+      {
+        "tekst": "Vann ung plante i tørke",
+        "mnd_fra": 5,
+        "mnd_til": 8,
+        "gjentas": "manedlig",
+        "notat": "Etablerte trær klarer seg selv."
+      }
+    ]
+  },
+  {
+    "navn": "Japansk lønn",
+    "latin": "Acer palmatum",
+    "alias": [
+      "japanlønn",
+      "viftelønn"
+    ],
+    "herdighet": "H3–H4",
+    "plassering": "Lunt, halvskygge, skjermet mot vind",
+    "jord": "Humusrik, veldrenert, lett sur",
+    "vanning": "Jevnt fuktig",
+    "gjodsling": "Sparsomt",
+    "beskjaering_naar": "Helst aldri",
+    "beskjaering_hvordan": "Kun døde greiner, sensommer",
+    "vinterdekking": "Dekk rotpartiet, vurder striesekk rundt unge planter",
+    "sykdommer": "Frosttørke, visnesyke",
+    "oppgaver": [
+      {
+        "tekst": "Dekk rotpartiet før vinteren",
+        "mnd_fra": 11,
+        "mnd_til": 11,
+        "gjentas": "arlig",
+        "notat": "Særlig viktig de første årene."
+      }
+    ]
+  },
+  {
+    "navn": "Thuja",
+    "latin": "Thuja occidentalis",
+    "alias": [
+      "tuja",
+      "thujahekk",
+      "smaragd"
+    ],
+    "herdighet": "H4–H6",
+    "plassering": "Sol til halvskygge",
+    "jord": "Fuktighetsholdende",
+    "vanning": "Rikelig de to første årene og i tørke",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Juni",
+    "beskjaering_hvordan": "Klipp lett, aldri inn i bar ved",
+    "vinterdekking": "Vann godt før frost — vintertørke er største trussel",
+    "sykdommer": "Brunfarging av vintertørke",
+    "oppgaver": [
+      {
+        "tekst": "Klipp hekken",
+        "mnd_fra": 6,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": "Aldri inn i bar ved — den blir ikke grønn igjen."
+      },
+      {
+        "tekst": "Vann grundig i tørke og før frost",
+        "mnd_fra": 6,
+        "mnd_til": 10,
+        "gjentas": "manedlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Liguster",
+    "latin": "Ligustrum vulgare",
+    "alias": [
+      "ligusterhekk"
+    ],
+    "herdighet": "H3–H4",
+    "plassering": "Sol til halvskygge",
+    "jord": "Nøysom",
+    "vanning": "Første år",
+    "gjodsling": "Vår ved behov",
+    "beskjaering_naar": "Juni og august",
+    "beskjaering_hvordan": "Klipp smalere i toppen enn i bunnen",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Klipp hekken",
+        "mnd_fra": 6,
+        "mnd_til": 8,
+        "gjentas": "manedlig",
+        "notat": "To klipp holder: juni og august."
+      }
+    ]
+  },
+  {
+    "navn": "Bøkehekk",
+    "latin": "Fagus sylvatica",
+    "alias": [
+      "bøk",
+      "agnbøk",
+      "agnbøkhekk"
+    ],
+    "herdighet": "H3–H5",
+    "plassering": "Sol til halvskygge",
+    "jord": "Veldrenert",
+    "vanning": "De to første årene",
+    "gjodsling": "Ved behov",
+    "beskjaering_naar": "Juni–juli",
+    "beskjaering_hvordan": "Ett klipp i sesongen holder formen",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Bøkelus",
+    "oppgaver": [
+      {
+        "tekst": "Klipp hekken",
+        "mnd_fra": 6,
+        "mnd_til": 7,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Barlind",
+    "latin": "Taxus baccata",
+    "alias": [
+      "barlindhekk"
+    ],
+    "herdighet": "H4–H5",
+    "plassering": "Sol til dyp skygge",
+    "jord": "Veldrenert",
+    "vanning": "Første år",
+    "gjodsling": "Ved behov",
+    "beskjaering_naar": "Juni",
+    "beskjaering_hvordan": "Tåler hard klipp, skyter fra gammel ved",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Giftig — vær obs med barn og husdyr",
+    "oppgaver": [
+      {
+        "tekst": "Klipp hekken",
+        "mnd_fra": 6,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Lupin",
+    "latin": "Lupinus",
+    "alias": [
+      "lupiner"
+    ],
+    "herdighet": "H7",
+    "plassering": "Sol",
+    "jord": "Nøysom, litt sur",
+    "vanning": "Ikke nødvendig",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Etter frømodning om ønskelig",
+    "beskjaering_hvordan": "Skjær ned stengler",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Frør seg villig — fjern frøstander om du vil begrense den",
+    "oppgaver": []
+  },
+  {
+    "navn": "Solhatt",
+    "latin": "Echinacea / Rudbeckia",
+    "alias": [
+      "rudbeckia",
+      "echinacea"
+    ],
+    "herdighet": "H4–H7",
+    "plassering": "Full sol",
+    "jord": "Veldrenert",
+    "vanning": "Tåler tørke",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Vår",
+    "beskjaering_hvordan": "Fjern fjorårets stengler — la dem stå i vinter for fuglene",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": []
+  },
+  {
+    "navn": "Storkenebb",
+    "latin": "Geranium",
+    "alias": [
+      "hagestorkenebb",
+      "geranium"
+    ],
+    "herdighet": "H7",
+    "plassering": "Sol til skygge",
+    "jord": "Nøysom",
+    "vanning": "Ikke nødvendig",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Etter første blomstring om ønskelig",
+    "beskjaering_hvordan": "Klipp ned for ny bladvekst",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": []
+  },
+  {
+    "navn": "Daglilje",
+    "latin": "Hemerocallis",
+    "alias": [
+      "dagliljer"
+    ],
+    "herdighet": "H7",
+    "plassering": "Sol til halvskygge",
+    "jord": "Nøysom",
+    "vanning": "Ikke nødvendig",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Ikke nødvendig",
+    "beskjaering_hvordan": "",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": []
+  },
+  {
+    "navn": "Iris",
+    "latin": "Iris germanica",
+    "alias": [
+      "hageiris",
+      "skjeggiris"
+    ],
+    "herdighet": "H6–H7",
+    "plassering": "Full sol, rhizomene skal se sola",
+    "jord": "Skrinn, veldrenert",
+    "vanning": "Ikke nødvendig",
+    "gjodsling": "Sparsomt",
+    "beskjaering_naar": "Ikke nødvendig",
+    "beskjaering_hvordan": "Del rhizomene hvert 4.–5. år etter blomstring",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Rhizomeråte i våt jord",
+    "oppgaver": []
+  },
+  {
+    "navn": "Tulipan",
+    "latin": "Tulipa",
+    "alias": [
+      "tulipaner"
+    ],
+    "herdighet": "H6",
+    "plassering": "Sol, veldrenert",
+    "jord": "Veldrenert — løken råtner i vått",
+    "vanning": "Ikke nødvendig",
+    "gjodsling": "Litt ved spiring",
+    "beskjaering_naar": "Etter blomstring",
+    "beskjaering_hvordan": "La bladverket visne helt ned før fjerning",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Tulipanbrann",
+    "oppgaver": [
+      {
+        "tekst": "La bladverket visne ned naturlig",
+        "mnd_fra": 5,
+        "mnd_til": 6,
+        "gjentas": "arlig",
+        "notat": "Bladene lader løken til neste år — ikke klipp for tidlig."
+      }
+    ]
+  },
+  {
+    "navn": "Påskelilje",
+    "latin": "Narcissus",
+    "alias": [
+      "narsiss",
+      "påskeliljer",
+      "pinselilje"
+    ],
+    "herdighet": "H6–H7",
+    "plassering": "Sol til halvskygge",
+    "jord": "Veldrenert",
+    "vanning": "Ikke nødvendig",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Etter nedvisning",
+    "beskjaering_hvordan": "La bladene visne ned naturlig",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt; hjortedyr unngår den",
+    "oppgaver": []
+  },
+  {
+    "navn": "Rabarbra",
+    "latin": "Rheum rhabarbarum",
+    "alias": [
+      "rabarbraplante"
+    ],
+    "herdighet": "H8",
+    "plassering": "Sol",
+    "jord": "Dyp, svært næringsrik",
+    "vanning": "I tørke under høsting",
+    "gjodsling": "Rikelig kompost eller husdyrgjødsel om våren",
+    "beskjaering_naar": "Ikke nødvendig",
+    "beskjaering_hvordan": "Fjern blomsterstengler når de kommer",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Gjødsle rikelig",
+        "mnd_fra": 4,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "Storeter — kompost eller husdyrgjødsel."
+      }
+    ]
+  },
+  {
+    "navn": "Plen",
+    "latin": "",
+    "alias": [
+      "gressplen",
+      "gress",
+      "gresset",
+      "plenen"
+    ],
+    "herdighet": "Hele landet",
+    "plassering": "Sol gir tettest plen",
+    "jord": "Veldrenert; kalk ved mose og lav pH",
+    "vanning": "Sjelden og grundig fremfor ofte og lite",
+    "gjodsling": "Mai og august",
+    "beskjaering_naar": "Vekstsesongen",
+    "beskjaering_hvordan": "Klipp aldri mer enn en tredjedel av høyden",
+    "vinterdekking": "Ikke gå på frossen plen",
+    "sykdommer": "Mose ved skygge, fukt og lav pH",
+    "oppgaver": [
+      {
+        "tekst": "Gjødsle plenen",
+        "mnd_fra": 5,
+        "mnd_til": 8,
+        "gjentas": "arlig",
+        "notat": "Én runde i mai og én i august holder."
+      }
+    ]
+  },
+  {
+    "navn": "Kaprifol",
+    "latin": "Lonicera",
+    "alias": [
+      "vivendel",
+      "kaprifolium"
+    ],
+    "herdighet": "H3–H6",
+    "plassering": "Sol til halvskygge, klatrestøtte",
+    "jord": "Næringsrik, fuktighetsholdende",
+    "vanning": "I tørke",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Etter blomstring",
+    "beskjaering_hvordan": "Tynn ved behov",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Bladlus, meldugg i tørke",
+    "oppgaver": [
+      {
+        "tekst": "Tynn etter blomstring",
+        "mnd_fra": 8,
+        "mnd_til": 8,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Villvin",
+    "latin": "Parthenocissus",
+    "alias": [
+      "rådhusvillvin",
+      "klatrevillvin"
+    ],
+    "herdighet": "H4–H6",
+    "plassering": "Sol til skygge, selvklatrende",
+    "jord": "Nøysom",
+    "vanning": "Første år",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Sommer",
+    "beskjaering_hvordan": "Styr veksten bort fra takrenner, vinduer og treverk",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Styr veksten bort fra takrenner og vinduer",
+        "mnd_fra": 6,
+        "mnd_til": 8,
+        "gjentas": "arlig",
+        "notat": ""
+      }
+    ]
+  },
+  {
+    "navn": "Astilbe",
+    "latin": "Astilbe",
+    "alias": [
+      "spirea-astilbe",
+      "perlespirea"
+    ],
+    "herdighet": "H6–H7",
+    "plassering": "Halvskygge",
+    "jord": "Fuktig, humusrik — tåler ikke tørke",
+    "vanning": "Jevnt fuktig hele sesongen",
+    "gjodsling": "Litt kompost vår",
+    "beskjaering_naar": "Vår",
+    "beskjaering_hvordan": "Fjern fjorårets stengler",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Svir i tørke",
+    "oppgaver": [
+      {
+        "tekst": "Vann i tørkeperioder",
+        "mnd_fra": 6,
+        "mnd_til": 8,
+        "gjentas": "manedlig",
+        "notat": "Tørke er det eneste som tar knekken på den."
+      }
+    ]
+  },
+  {
+    "navn": "Prydgress",
+    "latin": "Miscanthus / Calamagrostis",
+    "alias": [
+      "prydgräs",
+      "elefantgress",
+      "kinagress",
+      "sølvbunke"
+    ],
+    "herdighet": "H4–H7, sortsavhengig",
+    "plassering": "Sol",
+    "jord": "Veldrenert",
+    "vanning": "Første år",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Mars–april",
+    "beskjaering_hvordan": "Klipp ned til 10–15 cm før ny vekst",
+    "vinterdekking": "La det stå i vinter — beskytter rota og er vakkert med rim",
+    "sykdommer": "Lite utsatt",
+    "oppgaver": [
+      {
+        "tekst": "Klipp ned før ny vekst",
+        "mnd_fra": 3,
+        "mnd_til": 4,
+        "gjentas": "arlig",
+        "notat": "La gresset stå gjennom vinteren."
+      }
+    ]
+  },
+  {
+    "navn": "Ridderspore",
+    "latin": "Delphinium",
+    "alias": [
+      "riddersporer"
+    ],
+    "herdighet": "H5–H7",
+    "plassering": "Sol, skjermet mot vind",
+    "jord": "Dyp, næringsrik",
+    "vanning": "I tørke",
+    "gjodsling": "Vår",
+    "beskjaering_naar": "Etter blomstring",
+    "beskjaering_hvordan": "Klipp ned for mulig gjenblomstring",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Snegler om våren, meldugg",
+    "oppgaver": [
+      {
+        "tekst": "Sett opp støtte tidlig",
+        "mnd_fra": 5,
+        "mnd_til": 5,
+        "gjentas": "arlig",
+        "notat": "De høye stenglene knekker i vind uten støtte."
+      }
+    ]
+  },
+  {
+    "navn": "Svarthyll",
+    "latin": "Sambucus nigra",
+    "alias": [
+      "hyll",
+      "hylletre"
+    ],
+    "herdighet": "H4–H6",
+    "plassering": "Sol til halvskygge",
+    "jord": "Næringsrik, fuktig",
+    "vanning": "Klarer seg selv",
+    "gjodsling": "Ikke nødvendig",
+    "beskjaering_naar": "Mars",
+    "beskjaering_hvordan": "Tåler hard nedskjæring",
+    "vinterdekking": "Ikke nødvendig",
+    "sykdommer": "Bladlus",
+    "oppgaver": [
+      {
+        "tekst": "Beskjær ved behov",
+        "mnd_fra": 3,
+        "mnd_til": 3,
+        "gjentas": "arlig",
+        "notat": "Tåler å klippes hardt ned."
+      }
+    ]
+  }
+]
