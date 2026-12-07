@@ -37,11 +37,14 @@ Hvert steg ender med en publisert app som virker. Kryss av når «Ferdig når» 
 **Ferdig når:** en plante lagt inn av den ene vises hos den andre, og testene er grønne.
 
 ## Steg 4 – Kart
-- [ ] OpenLayers med lagliste i `src/kart/lag.ts`: topografisk kart, terreng (lidar) og eiendomsgrenser
-- [ ] Kartet åpner over husstandens adresse
-- [ ] Punkter i plantens farge, infokort og plasseringsmodus
-- [ ] «Plasser på kartet» etter Legg til, og «Vis på kartet» på plantekortet
-- [ ] Kreditering «© Kartverket»
+- [x] OpenLayers med lagliste i `src/kart/lag.ts`: topografisk kart, terreng (lidar) og eiendomsgrenser
+- [x] Kartet åpner over husstandens adresse
+- [x] Punkter i plantens farge, infokort og plasseringsmodus
+- [x] «Plasser på kartet» etter Legg til, og «Vis på kartet» på plantekortet
+- [x] Kreditering «© Kartverket»
+- [x] Posisjon: «Min posisjon» på kartet og «Der jeg står» i plasseringsmodus
+- [ ] Terreng og eiendomsgrenser sjekket på telefon (geonorge.no er sperret i utviklingsmiljøet)
+- [ ] Testet på to telefoner (venter på at Supabase-prosjektet startes igjen)
 
 **Ferdig når:** punkter satt av den ene står på samme sted hos den andre.
 

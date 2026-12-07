@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { hentPlanter, lagrePlante, slettPlante, type Plante } from "./planter";
+import { hentPlanter, lagrePlante, lagrePlassering, slettPlante, type Plante } from "./planter";
 import { feilmelding } from "../lib/innlogging";
 import type { Lagring } from "../lib/planter";
 import type { PlanteUtkast } from "../lib/utkast";
@@ -71,8 +71,13 @@ export function useHage(husstandId: string, vedHenting?: () => void) {
 
   const lagre = useCallback((u: PlanteUtkast) => utfor(() => lagrePlante(husstandId, u)), [utfor, husstandId]);
   const slett = useCallback((id: string) => utfor(() => slettPlante(id)), [utfor]);
+  const plasser = useCallback(
+    (planteId: string, punkter: { id: string; lon: number; lat: number }[], farge: string) =>
+      utfor(() => lagrePlassering(planteId, punkter, farge)),
+    [utfor],
+  );
 
-  return { planter, laster, hentFeil, lagring, hent, lagre, slett };
+  return { planter, laster, hentFeil, lagring, hent, lagre, slett, plasser };
 }
 
 export type Hage = ReturnType<typeof useHage>;

@@ -126,6 +126,28 @@ do $$ begin
   assert (select endret_av from public.planter) = '00000000-0000-4000-8000-00000000000a', 'nytt punkt skal røre planten';
 end $$;
 
+-- Plasseringsmodus lagrer farge og punkter med egne id-er og upsert, og fjerner bortvalgte
+-- med «not in». Alt må virke under RLS og tåle å kjøres to ganger.
+select pg_temp.som('00000000-0000-4000-8000-00000000000b');
+do $$
+declare p uuid := current_setting('test.p1')::uuid;
+begin
+  for i in 1..2 loop
+    update public.planter set farge = '#2E6FA8' where id = p;
+    insert into public.punkter (id, plante_id, lon, lat)
+    values ('44444444-4444-4444-8444-444444444441', p, 10.70003, 59.90003),
+           ('44444444-4444-4444-8444-444444444442', p, 10.70004, 59.90004)
+    on conflict (id) do update set plante_id = excluded.plante_id, lon = excluded.lon, lat = excluded.lat;
+  end loop;
+  assert (select count(*) from public.punkter where plante_id = p) = 4, 'upsert to ganger skal gi 4 punkter';
+  delete from public.punkter where plante_id = p
+    and id not in ('44444444-4444-4444-8444-444444444441', '44444444-4444-4444-8444-444444444442');
+  assert (select count(*) from public.punkter where plante_id = p) = 2, 'bortvalgte punkter skal fjernes';
+  assert (select farge from public.planter where id = p) = '#2E6FA8', 'fargen skal lagres';
+  assert (select endret_av from public.planter where id = p) = '00000000-0000-4000-8000-00000000000b',
+    'Bjørn skal være siste endrer etter plasseringen';
+end $$;
+
 -- Cecilie ser ingenting fra Annas husstand og kan ikke endre noe der
 select pg_temp.som('00000000-0000-4000-8000-00000000000c');
 do $$
@@ -153,6 +175,14 @@ end $$;
 do $$ begin
   insert into public.oppgaver (plante_id, tekst, mnd_fra, mnd_til) values (current_setting('test.p1')::uuid, 'Inntrenger', 1, 1);
   raise exception 'FEIL: Cecilie fikk legge oppgave på Annas plante';
+exception when insufficient_privilege then null;
+end $$;
+
+do $$ begin
+  insert into public.punkter (id, plante_id, lon, lat)
+  values ('44444444-4444-4444-8444-444444444441', current_setting('test.p1')::uuid, 0, 0)
+  on conflict (id) do update set lon = excluded.lon, lat = excluded.lat;
+  raise exception 'FEIL: Cecilie fikk flytte et av Annas punkter';
 exception when insufficient_privilege then null;
 end $$;
 

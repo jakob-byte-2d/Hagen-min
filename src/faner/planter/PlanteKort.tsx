@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { CalendarDays, MapPin, Pencil } from "lucide-react";
+import { CalendarDays, Map as KartIkon, MapPin, Pencil } from "lucide-react";
 import { Kort } from "../../komponenter/Kort";
 import { Medaljong } from "../../komponenter/Medaljong";
 import { OppgaveListe, Rad, SkjotselsRader, WikiLenke } from "../../komponenter/Detaljer";
@@ -11,9 +11,11 @@ interface Props {
   plante: Plante;
   navnFor: (id: string | null) => string | undefined;
   rediger: () => void;
+  visPaKartet: () => void;
+  plasser: () => void;
 }
 
-export function PlanteKort({ plante, navnFor, rediger }: Props) {
+export function PlanteKort({ plante, navnFor, rediger, visPaKartet, plasser }: Props) {
   const [apen, setApen] = useState(false);
   const historikk = historikkTekst(plante, navnFor);
 
@@ -48,14 +50,23 @@ export function PlanteKort({ plante, navnFor, rediger }: Props) {
         </button>
       </div>
 
-      <button
-        type="button"
-        onClick={() => setApen(!apen)}
-        aria-expanded={apen}
-        className="min-h-11 w-full border-t border-kant px-3 py-2 text-left text-xs font-medium tracking-widest text-dempet uppercase"
-      >
-        {apen ? "Skjul skjøtsel" : "Vis skjøtsel"}
-      </button>
+      <div className="flex border-t border-kant">
+        <button
+          type="button"
+          onClick={() => setApen(!apen)}
+          aria-expanded={apen}
+          className="min-h-11 flex-1 px-3 py-2 text-left text-xs font-medium tracking-widest text-dempet uppercase"
+        >
+          {apen ? "Skjul skjøtsel" : "Vis skjøtsel"}
+        </button>
+        <button
+          type="button"
+          onClick={plante.punkter.length > 0 ? visPaKartet : plasser}
+          className="inline-flex min-h-11 items-center gap-1.5 border-l border-kant px-3 py-2 text-xs font-medium tracking-widest text-skog uppercase"
+        >
+          <KartIkon size={13} /> {plante.punkter.length > 0 ? "Vis på kartet" : "Plasser på kartet"}
+        </button>
+      </div>
 
       {apen && (
         <div className="px-3 pb-2">

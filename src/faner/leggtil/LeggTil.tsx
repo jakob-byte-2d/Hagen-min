@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { BookOpen, Check, MapPin, PenLine, Plus, Save, Search } from "lucide-react";
+import { BookOpen, Check, Map as KartIkon, MapPin, PenLine, Plus, Save, Search } from "lucide-react";
 import { Kort } from "../../komponenter/Kort";
 import { Knapp } from "../../komponenter/Knapp";
 import { Blomst } from "../../komponenter/Blomst";
@@ -15,14 +15,15 @@ type Steg =
   | { steg: "sok" }
   | { steg: "treff"; utkast: PlanteUtkast }
   | { steg: "manuell"; melding: string }
-  | { steg: "lagt"; navn: string };
+  | { steg: "lagt"; navn: string; id: string };
 
 interface Props {
   lagre: (u: PlanteUtkast) => Promise<void>;
   gaTilPlanter: () => void;
+  plasser: (planteId: string) => void;
 }
 
-export function LeggTil({ lagre, gaTilPlanter }: Props) {
+export function LeggTil({ lagre, gaTilPlanter, plasser }: Props) {
   const [tilstand, setTilstand] = useState<Steg>({ steg: "sok" });
   const [navn, setNavn] = useState("");
   const [sted, setSted] = useState("");
@@ -50,7 +51,7 @@ export function LeggTil({ lagre, gaTilPlanter }: Props) {
 
   async function lagreUtkast(u: PlanteUtkast) {
     await lagre(u);
-    setTilstand({ steg: "lagt", navn: u.navn });
+    setTilstand({ steg: "lagt", navn: u.navn, id: u.id });
   }
 
   async function lagreTreff(u: PlanteUtkast) {
@@ -74,7 +75,10 @@ export function LeggTil({ lagre, gaTilPlanter }: Props) {
         <h2 className="mt-3 font-serif text-xl text-skog">Lagt i hagen</h2>
         <p className="mt-1 text-sm text-dempet">{tilstand.navn} er lagret, og de andre i husstanden ser den også.</p>
         <div className="mt-4 flex flex-col gap-2">
-          <Knapp onClick={gaTilPlanter} className="w-full">
+          <Knapp onClick={() => plasser(tilstand.id)} className="w-full">
+            <KartIkon size={16} /> Plasser på kartet
+          </Knapp>
+          <Knapp variant="sekundar" onClick={gaTilPlanter} className="w-full">
             <Check size={16} /> Se hagen
           </Knapp>
           <Knapp variant="sekundar" onClick={nullstill} className="w-full">

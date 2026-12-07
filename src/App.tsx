@@ -1,21 +1,26 @@
-import { useCallback, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useState } from "react";
 import { CalendarDays, Leaf, Map, Plus, Users, type LucideIcon } from "lucide-react";
 import { Blomst } from "./komponenter/Blomst";
 import { Kort } from "./komponenter/Kort";
 import { Knapp } from "./komponenter/Knapp";
 import { FANER, STARTFANE, type FaneId } from "./lib/faner";
 import { lagringsTekst } from "./lib/planter";
-import { UnderBygging } from "./faner/UnderBygging";
 import { Skall } from "./faner/husstand/Skall";
 import { Velkommen } from "./faner/husstand/Velkommen";
 import { HusstandSide } from "./faner/husstand/HusstandSide";
 import { LeggTil } from "./faner/leggtil/LeggTil";
-import { Planter } from "./faner/planter/Planter";
+import { Laster, Planter } from "./faner/planter/Planter";
 import { Plan } from "./faner/plan/Plan";
 import { harDatabase } from "./data/supabase";
 import { useOkt } from "./data/okt";
 import { useHage } from "./data/hage";
 import type { MinHusstand } from "./data/husstand";
+
+// Kartet (OpenLayers) lastes først når det trengs, så resten av appen starter raskt.
+const KartFane = lazy(() => import("./faner/kart/KartFane").then((m) => ({ default: m.KartFane })));
+const PlasseringsModus = lazy(() =>
+  import("./faner/kart/PlasseringsModus").then((m) => ({ default: m.PlasseringsModus })),
+);
 
 const IKONER: Record<FaneId, LucideIcon> = {
   leggtil: Plus,
@@ -64,6 +69,9 @@ export default function App() {
 function Hagen({ min, oppdater }: { min: MinHusstand; oppdater: () => Promise<void> }) {
   const [fane, setFane] = useState<FaneId>(STARTFANE);
   const [visHusstand, setVisHusstand] = useState(false);
+  // Planten som vises når Kart-fanen åpnes fra «Vis på kartet», og planten som plasseres nå.
+  const [kartFokus, setKartFokus] = useState<{ id: string; n: number } | null>(null);
+  const [plasserer, setPlasserer] = useState<string | null>(null);
   // Husstanden hentes på nytt sammen med plantene, så nye medlemmer får navn.
   const hage = useHage(min.husstand.id, oppdater);
 
@@ -72,11 +80,21 @@ function Hagen({ min, oppdater }: { min: MinHusstand; oppdater: () => Promise<vo
     [min.medlemmer],
   );
 
-  const byttFane = (f: FaneId) => {
+  const byttFane = (f: FaneId, fokus: { id: string; n: number } | null = null) => {
     setFane(f);
+    setKartFokus(fokus);
     hage.hent();
     window.scrollTo(0, 0);
   };
+
+  const visPaKartet = (id: string) => byttFane("kart", { id, n: Date.now() });
+  const hjem =
+    min.husstand.lon !== null && min.husstand.lat !== null ? { lon: min.husstand.lon, lat: min.husstand.lat } : null;
+  const plantenSomPlasseres = plasserer ? hage.planter.find((p) => p.id === plasserer) : undefined;
+  // Er planten slettet i mellomtiden, lukkes plasseringen.
+  useEffect(() => {
+    if (plasserer && !hage.laster && !plantenSomPlasseres) setPlasserer(null);
+  }, [plasserer, hage.laster, plantenSomPlasseres]);
 
   const status = lagringsTekst(hage.lagring, hage.planter, navnFor);
 
@@ -109,11 +127,26 @@ function Hagen({ min, oppdater }: { min: MinHusstand; oppdater: () => Promise<vo
         </header>
 
         <main>
-          {fane === "leggtil" && <LeggTil lagre={hage.lagre} gaTilPlanter={() => byttFane("planter")} />}
-          {fane === "planter" && <Planter hage={hage} navnFor={navnFor} gaTilLeggTil={() => byttFane("leggtil")} />}
-          {fane === "kart" && (
-            <UnderBygging tittel="Hagekartet" tekst="Her kommer kartet over eiendommen, med plantene plassert." />
+          {fane === "leggtil" && (
+            <LeggTil lagre={hage.lagre} gaTilPlanter={() => byttFane("planter")} plasser={setPlasserer} />
           )}
+          {fane === "planter" && (
+            <Planter
+              hage={hage}
+              navnFor={navnFor}
+              gaTilLeggTil={() => byttFane("leggtil")}
+              visPaKartet={visPaKartet}
+              plasser={setPlasserer}
+            />
+          )}
+          {fane === "kart" &&
+            (hage.laster ? (
+              <Laster tekst="Henter kartet …" />
+            ) : (
+              <Suspense fallback={<Laster tekst="Henter kartet …" />}>
+                <KartFane planter={hage.planter} hjem={hjem} fokus={kartFokus} plasser={setPlasserer} />
+              </Suspense>
+            ))}
           {fane === "plan" && <Plan planter={hage.planter} laster={hage.laster} gaTilLeggTil={() => byttFane("leggtil")} />}
         </main>
 
@@ -149,6 +182,19 @@ function Hagen({ min, oppdater }: { min: MinHusstand; oppdater: () => Promise<vo
       </nav>
 
       {visHusstand && <HusstandSide min={min} oppdater={oppdater} lukk={() => setVisHusstand(false)} />}
+
+      {plantenSomPlasseres && (
+        <Suspense fallback={null}>
+          <PlasseringsModus
+            key={plantenSomPlasseres.id}
+            plante={plantenSomPlasseres}
+            planter={hage.planter}
+            hjem={hjem}
+            plasser={hage.plasser}
+            lukk={() => setPlasserer(null)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }

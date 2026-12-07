@@ -72,20 +72,29 @@ Et planteregister med skjøtselsplan og hagekart for en husstand. Flere i samme 
 **Visning**
 - Kartet åpner over husstandens adresse, zoomet inn på eiendommen.
 - Bakgrunn, velg én: **Topografisk kart** eller **Terreng** (skyggerelieff fra lidar).
-- Lag av og på: **Eget bilde** (hvis lastet opp) og **Eiendomsgrenser**.
-- Knip og dra for å zoome og flytte. I tillegg zoomknapper og «Til eiendommen».
+- Lag av og på: **Eget bilde** (hvis lastet opp) og **Eiendomsgrenser**. Bakgrunn og lag velges under knappen **Kartlag**, og valget huskes på telefonen.
+- Knip og dra for å zoome og flytte. I tillegg zoomknapper og «Til eiendommen». Kartet roterer ikke; nord er alltid opp.
 - Alle kontroller ligger **over** kartet.
+- Svarer ikke et lag fra Kartverket, står det «Fikk ikke hentet Terreng fra Kartverket akkurat nå» over kartet.
 - **Kreditering** vises alltid i hjørnet: «© Kartverket» med lenke. Når eget bilde vises, også bildets kildetekst.
 
 **Punkter**
 - Hver plante kan ha flere punkter. Punktene tegnes som små blomstnåler i plantens farge.
-- Trykk på et punkt viser et infokort under kartet: navn, latinsk navn, sted, plantedato, herdighet, notater, oppgaver, Wikipedia-lenke og «Endre plassering».
+- Trykk på et punkt viser et infokort under kartet: navn, latinsk navn, sted, plantedato, herdighet, notater, oppgaver, Wikipedia-lenke og «Endre plassering». Trykk på tomt kart lukker det.
 - Teller: «5 planter plassert · 9 punkter» og «3 planter er ikke plassert ennå».
+- På plantekortet står **«Plasser på kartet»** når planten ikke har punkter, ellers **«Vis på kartet»**, som åpner Kart-fanen med planten valgt.
 
 **Plasseringsmodus** (for én plante, åpnes fra plantekort, infokort eller etter «Legg til»)
-- Kontroller over kartet: **Lagre plasseringen**, fargevelger (8 farger), **Angre siste**, **Fjern alle** og telleren «3 punkter».
+- Kontroller over kartet: **Lagre plasseringen**, fargevelger (8 farger), **Der jeg står**, **Angre siste**, **Fjern alle** og telleren «3 punkter».
 - Trykk på kartet legger til et punkt. Trykk på et av plantens egne punkter fjerner det.
 - Andre planters punkter vises dempet.
+- Ingenting lagres før «Lagre plasseringen». Lukker man med endringer, spør appen først.
+
+**Posisjon**
+- Knappen **Min posisjon** viser en blå prikk der telefonen er, med en ring for hvor usikker posisjonen er, og flytter kartet dit. Nøyaktigheten står ved knappene, f.eks. «± 6 m». Trykk igjen slår den av.
+- **Der jeg står** i plasseringsmodus legger et punkt der telefonen er. Appen venter opptil 15 sekunder på en posisjon som er bedre enn ± 15 m. Blir den ikke det, forklarer appen og tilbyr «Legg til likevel» eller «Prøv igjen».
+- Posisjonen brukes bare mens appen er åpen og knappen er på. Den lagres aldri, bortsett fra som punkter brukeren selv lagrer.
+- Nettleseren spør om lov første gang. Sier brukeren nei, eller finnes ikke posisjonen, forklarer appen hvorfor på norsk.
 
 ## 10. Eget bilde over kartet
 
